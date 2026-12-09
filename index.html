@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Aishwarya Lad · Product Marketing for Healthcare</title>
+  <meta name="description" content="Product marketer turning complex healthcare innovations into compelling stories, meaningful adoption and measurable business growth." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Manrope:wght@300..800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="shared/tw.js"></script>
+  <script src="shared/data.js"></script>
+  <script src="shared/fx.js"></script>
+</head>
+<body class="bg-ivory font-sans text-ink antialiased selection:bg-teal selection:text-ivory">
+
+  <!-- Nav: floating pill -->
+  <header class="fixed inset-x-0 top-4 z-50 flex justify-center px-4">
+    <nav class="flex w-full max-w-3xl items-center gap-1 rounded-full border border-ink/10 bg-ivory/75 p-1.5 pl-2 shadow-[0_8px_30px_-12px_rgba(23,36,58,.25)] backdrop-blur-xl">
+      <a href="#top" class="grid size-9 place-items-center rounded-full bg-ink font-serif text-sm text-ivory" aria-label="Aishwarya Lad, home">AL</a>
+      <div class="ml-2 hidden items-center text-sm font-medium text-ink/70 sm:flex">
+        <a href="#work" class="rounded-full px-3 py-2 hover:bg-ink/5 hover:text-ink">Work</a>
+        <a href="#thinking" class="rounded-full px-3 py-2 hover:bg-ink/5 hover:text-ink">How I think</a>
+        <a href="#experience" class="rounded-full px-3 py-2 hover:bg-ink/5 hover:text-ink">Experience</a>
+        <a href="#beyond" class="rounded-full px-3 py-2 hover:bg-ink/5 hover:text-ink">Beyond work</a>
+      </div>
+      <a href="#connect" data-magnet class="ml-auto rounded-full bg-ink px-4 py-2 text-sm font-semibold text-ivory hover:bg-teal">Let's connect</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="relative overflow-hidden px-6 pb-16 pt-40 sm:pt-48">
+      <div class="pointer-events-none absolute inset-0 bg-[linear-gradient(to_right,rgba(23,36,58,.05)_1px,transparent_1px),linear-gradient(to_bottom,rgba(23,36,58,.05)_1px,transparent_1px)] bg-[size:64px_64px] [mask-image:radial-gradient(ellipse_at_top,black_30%,transparent_75%)]"></div>
+      <div class="pointer-events-none absolute -right-40 -top-40 size-[36rem] rounded-full bg-teal/15 blur-3xl"></div>
+      <div class="relative mx-auto max-w-6xl">
+        <div data-reveal class="inline-flex items-center gap-2 rounded-full border border-ink/10 bg-white/60 py-1 pl-1 pr-3 text-xs font-semibold text-ink/70 backdrop-blur">
+          <span class="rounded-full bg-teal px-2 py-0.5 text-ivory">PMM</span> Healthcare · MedTech · Digital Health
+        </div>
+        <h1 data-reveal data-delay="80" class="mt-7 max-w-5xl text-[clamp(2.9rem,8.4vw,7.6rem)] font-semibold leading-[0.93] tracking-[-0.045em]">
+          I make healthcare innovation <span class="font-serif font-normal italic tracking-[-0.02em] text-teal">matter.</span>
+        </h1>
+        <div data-reveal data-delay="160" class="mt-10 grid gap-8 md:grid-cols-[1fr_1.1fr] md:items-end">
+          <p class="text-lg font-medium leading-snug text-ink sm:text-xl">
+            <span class="text-ink/45">Strategist by</span> thinking.<br />
+            <span class="text-ink/45">Marketer by</span> craft.<br />
+            <span class="text-ink/45">Storyteller by</span> instinct.
+          </p>
+          <div>
+            <p id="intro" class="text-base leading-relaxed text-ink/70 sm:text-lg"></p>
+            <div class="mt-6 flex flex-wrap gap-3">
+              <a href="#work" data-magnet class="group inline-flex items-center gap-2 rounded-full bg-ink px-6 py-3.5 text-sm font-semibold text-ivory hover:bg-teal">See selected work <span class="transition-transform group-hover:translate-x-0.5">→</span></a>
+              <a id="li-hero" target="_blank" rel="noopener" class="inline-flex items-center gap-2 rounded-full border border-ink/15 bg-white/60 px-6 py-3.5 text-sm font-semibold hover:border-ink/40">LinkedIn ↗</a>
+            </div>
+          </div>
+        </div>
+        <ul id="tags" class="mt-12 flex flex-wrap gap-2"></ul>
+      </div>
+    </section>
+
+    <!-- Metrics -->
+    <section class="px-6">
+      <div id="metrics" class="mx-auto grid max-w-6xl grid-cols-2 overflow-hidden rounded-3xl border border-ink/10 bg-white/70 lg:grid-cols-4"></div>
+      <p class="mx-auto mt-3 max-w-6xl text-xs text-ink/45">Revenue and MQL outcomes from Dōtō Health. Baselines and periods shared in conversation.</p>
+    </section>
+
+    <!-- Company marquee -->
+    <section aria-label="Organisations" class="mt-20 overflow-hidden border-y border-ink/10 py-6 [mask-image:linear-gradient(to_right,transparent,black_12%,black_88%,transparent)]">
+      <div id="marquee" class="flex w-max animate-marquee items-center gap-14 whitespace-nowrap text-2xl text-ink/40 motion-reduce:animate-none"></div>
+    </section>
+
+    <!-- About + pillars -->
+    <section class="px-6 py-28">
+      <div class="mx-auto grid max-w-6xl gap-12 md:grid-cols-[12rem_1fr]">
+        <div class="text-xs font-bold uppercase tracking-[0.25em] text-teal md:sticky md:top-28 md:self-start">About</div>
+        <div>
+          <p id="about-lead" data-reveal class="font-serif text-4xl leading-[1.08] sm:text-5xl"></p>
+          <div id="about-body" class="mt-8 max-w-3xl columns-1 gap-10 space-y-5 text-base leading-relaxed text-ink/70 lg:columns-2"></div>
+          <div id="pillars" class="mt-14 grid gap-4 md:grid-cols-3"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Work -->
+    <section id="work" class="scroll-mt-24 bg-white px-6 py-28">
+      <div class="mx-auto max-w-6xl">
+        <div class="flex flex-wrap items-end justify-between gap-6">
+          <div>
+            <div class="text-xs font-bold uppercase tracking-[0.25em] text-teal">Selected work</div>
+            <h2 class="mt-3 text-4xl font-semibold tracking-[-0.03em] sm:text-6xl">Eight case studies.<br /><span class="font-serif font-normal italic text-ink/50">Four business challenges.</span></h2>
+          </div>
+          <div id="filters" role="tablist" aria-label="Filter by chapter" class="flex flex-wrap gap-1.5 rounded-full bg-ivory p-1"></div>
+        </div>
+        <div id="cases" class="mt-14 border-t border-ink/10"></div>
+      </div>
+    </section>
+
+    <!-- How I think -->
+    <section id="thinking" class="scroll-mt-24 bg-ink px-6 py-28 text-ivory">
+      <div class="mx-auto max-w-6xl">
+        <div class="text-xs font-bold uppercase tracking-[0.25em] text-teal-300">How I think about marketing</div>
+        <h2 class="mt-4 text-[clamp(2.4rem,6vw,5.2rem)] font-semibold leading-[0.95] tracking-[-0.04em]">Understand. Position.<br /><span class="font-serif font-normal italic text-coral">Activate. Grow.</span></h2>
+        <ol id="steps" class="relative mt-16 grid gap-px overflow-hidden rounded-3xl bg-white/10 md:grid-cols-5"></ol>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience" class="scroll-mt-24 px-6 py-28">
+      <div class="mx-auto max-w-6xl">
+        <div class="text-xs font-bold uppercase tracking-[0.25em] text-teal">Experience</div>
+        <h2 class="mt-3 text-4xl font-semibold tracking-[-0.03em] sm:text-5xl">Diagnostics → Devices → <span class="font-serif font-normal italic">Digital health.</span></h2>
+        <div id="exp" class="mt-12 divide-y divide-ink/10 border-y border-ink/10"></div>
+        <div class="mt-10 grid gap-4 sm:grid-cols-2" id="edu"></div>
+      </div>
+    </section>
+
+    <!-- Beyond work -->
+    <section id="beyond" class="scroll-mt-24 px-6 pb-28">
+      <div class="mx-auto grid max-w-6xl gap-4 md:grid-cols-[1.3fr_1fr]">
+        <div data-reveal class="rounded-3xl bg-coral-300/35 p-10">
+          <div class="text-xs font-bold uppercase tracking-[0.25em] text-coral-700">Beyond work</div>
+          <p class="mt-5 font-serif text-3xl leading-tight sm:text-4xl">Storyteller by instinct. I notice the story inside the spec sheet: who it helps, and why they should care.</p>
+        </div>
+        <div data-reveal data-delay="100" class="flex flex-col justify-between rounded-3xl border border-ink/10 bg-white p-10">
+          <div class="text-xs font-bold uppercase tracking-[0.25em] text-ink/40">Both sides of marketing</div>
+          <p class="mt-5 text-lg leading-relaxed text-ink/75">I enjoy developing the strategy and getting involved in the execution, from the positioning doc to the labour-room demo.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Closing -->
+    <section id="connect" class="scroll-mt-24 px-3 pb-3">
+      <div class="relative overflow-hidden rounded-[2rem] bg-ink px-6 py-28 text-ivory sm:px-12">
+        <div class="pointer-events-none absolute -bottom-48 left-1/2 size-[42rem] -translate-x-1/2 rounded-full bg-teal/30 blur-3xl"></div>
+        <div class="relative mx-auto max-w-5xl text-center">
+          <h2 class="text-[clamp(2.4rem,7vw,6rem)] font-semibold leading-[0.95] tracking-[-0.045em]">Good products deserve great stories.</h2>
+          <p class="mt-4 font-serif text-3xl italic text-coral sm:text-4xl">Let's make something meaningful.</p>
+          <p id="closing-body" class="mx-auto mt-8 max-w-xl text-ivory/65"></p>
+          <div class="mt-10 flex flex-wrap justify-center gap-3">
+            <a id="li-close" target="_blank" rel="noopener" data-magnet class="rounded-full bg-ivory px-7 py-4 text-sm font-bold text-ink hover:bg-teal hover:text-ivory">Connect on LinkedIn ↗</a>
+            <a id="li-resume" target="_blank" rel="noopener" class="rounded-full border border-ivory/25 px-7 py-4 text-sm font-semibold hover:border-ivory/60">Request résumé</a>
+          </div>
+        </div>
+        <p id="footer" class="relative mt-24 text-center text-xs text-ivory/40"></p>
+      </div>
+    </section>
+  </main>
+
+  <script>
+    const $ = (id) => document.getElementById(id);
+    $('intro').textContent = PROFILE.intro;
+    ['li-hero', 'li-close', 'li-resume'].forEach((id) => ($(id).href = PROFILE.linkedin));
+    $('closing-body').textContent = CLOSING.body;
+    $('footer').textContent = PROFILE.footer;
+    $('tags').innerHTML = PROFILE.tags.map((t) => `<li class="rounded-full border border-ink/10 px-3.5 py-1.5 text-xs font-semibold text-ink/60">${t}</li>`).join('');
+
+    $('metrics').innerHTML = METRICS.map((m, i) => `
+      <div data-reveal data-delay="${i * 80}" class="border-ink/10 p-6 sm:p-8 ${i % 2 ? '' : 'border-r'} ${i < 2 ? 'border-b lg:border-b-0' : ''} ${i === 1 ? 'lg:border-r' : ''} ${i === 2 ? 'lg:border-r' : ''}">
+        <div class="text-5xl font-semibold tabular-nums tracking-[-0.04em] sm:text-6xl" data-count="${m.value}" data-prefix="${m.prefix}" data-suffix="${m.suffix}">${m.prefix}${m.value}${m.suffix}</div>
+        <div class="mt-3 text-sm font-bold">${m.label}</div>
+        <div class="mt-1 text-sm text-ink/50">${m.context}</div>
+      </div>`).join('');
+
+    const orgs = ['Dōtō Health', 'CareMother', 'Reach Global India', 'Suburban Diagnostics', 'NMIMS Mumbai', 'Maternal & fetal care', 'Infection prevention', 'Diagnostics'];
+    $('marquee').innerHTML = [...orgs, ...orgs].map((o, i) => `<span class="${i % 2 ? 'font-serif italic' : 'font-semibold tracking-tight'}">${o}</span><span class="text-teal">✦</span>`).join('');
+
+    $('about-lead').textContent = ABOUT.lead;
+    $('about-body').innerHTML = ABOUT.paras.map((p) => `<p class="break-inside-avoid">${p}</p>`).join('');
+    $('pillars').innerHTML = PILLARS.map((p, i) => `
+      <div data-spot data-reveal data-delay="${i * 90}" class="group relative overflow-hidden rounded-2xl border border-ink/10 bg-white p-6">
+        <div class="pointer-events-none absolute inset-0 opacity-0 transition-opacity duration-300 group-hover:opacity-100 bg-[radial-gradient(320px_circle_at_var(--x)_var(--y),rgba(22,140,133,.14),transparent_65%)]"></div>
+        <div class="relative flex items-center justify-between"><span class="font-serif text-3xl">${p.name}</span><span class="text-xs font-bold text-ink/30">0${i + 1}</span></div>
+        <p class="relative mt-4 text-sm leading-relaxed text-ink/65">${p.body}</p>
+      </div>`).join('');
+
+    // Work list with chapter filter
+    const renderCases = (ch) => {
+      $('cases').innerHTML = CASES.filter((c) => ch === -1 || c.ch === ch).map((c) => `
+        <details class="group border-b border-ink/10 [&_summary::-webkit-details-marker]:hidden">
+          <summary class="grid cursor-pointer list-none grid-cols-[2.5rem_1fr_auto] items-center gap-4 py-7 sm:grid-cols-[4rem_1fr_14rem_auto]">
+            <span class="text-sm font-bold tabular-nums text-ink/35">${c.n}</span>
+            <span>
+              <span class="block text-xl font-semibold tracking-[-0.02em] transition-colors group-hover:text-teal sm:text-3xl">${c.title}</span>
+              <span class="mt-1 block text-sm text-ink/50">${c.tag} · ${c.company}</span>
+            </span>
+            <span class="hidden sm:block">${c.metric ? `<span class="inline-flex items-baseline gap-2 rounded-full bg-teal/10 px-3 py-1.5"><b class="text-lg text-teal-700">${c.metric.value}</b><span class="text-xs text-teal-700/80">${c.metric.label}</span></span>` : ''}</span>
+            <span class="grid size-10 place-items-center rounded-full border border-ink/15 text-lg transition-all group-open:rotate-45 group-open:bg-ink group-open:text-ivory">+</span>
+          </summary>
+          <div class="grid gap-10 pb-12 pt-2 sm:pl-[4rem] lg:grid-cols-[1.15fr_1fr]">
+            <div>
+              <p class="font-serif text-2xl leading-snug sm:text-3xl">${c.question}</p>
+              <h4 class="mt-8 text-xs font-bold uppercase tracking-[0.2em] text-ink/40">The challenge</h4>
+              <p class="mt-2 leading-relaxed text-ink/75">${c.challenge}</p>
+              <h4 class="mt-8 text-xs font-bold uppercase tracking-[0.2em] text-ink/40">My strategic approach</h4>
+              <ul class="mt-3 space-y-2.5">${c.approach.map((a) => `<li class="flex gap-3 text-ink/75"><span class="mt-2 size-1.5 shrink-0 rounded-full bg-teal"></span>${a}</li>`).join('')}</ul>
+              <h4 class="mt-8 text-xs font-bold uppercase tracking-[0.2em] text-ink/40">My contribution</h4>
+              <p class="mt-2 text-ink/75">${c.role}</p>
+            </div>
+            <div class="space-y-5">
+              <div class="rounded-2xl bg-ivory p-6 sm:p-8">${ARTIFACTS[+c.n - 1]()}${MOCK_NOTE}</div>
+              <blockquote class="rounded-2xl border-l-4 border-coral bg-coral-300/20 p-6"><div class="text-xs font-bold uppercase tracking-[0.2em] text-coral-700">The story</div><p class="mt-2 font-serif text-2xl leading-snug">${c.story}</p></blockquote>
+              ${c.metric ? `<div class="flex items-baseline gap-3 rounded-2xl bg-ink p-6 text-ivory"><span class="text-5xl font-semibold tracking-tight">${c.metric.value}</span><span class="text-ivory/70">${c.metric.label}</span></div>` : ''}
+            </div>
+          </div>
+        </details>`).join('');
+    };
+    const tabs = ['All', ...CHAPTERS.map((c, i) => `0${i + 1} ${c.split(' & ')[0]}`)];
+    $('filters').innerHTML = tabs.map((t, i) => `<button role="tab" data-ch="${i - 1}" aria-selected="${i === 0}" class="rounded-full px-3.5 py-2 text-xs font-semibold text-ink/60 aria-selected:bg-ink aria-selected:text-ivory hover:text-ink aria-selected:hover:text-ivory">${t}</button>`).join('');
+    $('filters').addEventListener('click', (e) => {
+      const b = e.target.closest('button'); if (!b) return;
+      $('filters').querySelectorAll('button').forEach((x) => x.setAttribute('aria-selected', x === b));
+      renderCases(+b.dataset.ch);
+    });
+    renderCases(-1);
+
+    $('steps').innerHTML = STEPS.map((s, i) => `
+      <li data-reveal data-delay="${i * 80}" class="group bg-ink p-7 transition-colors hover:bg-ink-700">
+        <div class="flex items-center gap-3"><span class="grid size-8 place-items-center rounded-full border border-teal-300/40 text-xs font-bold text-teal-300">${i + 1}</span><span class="h-px flex-1 bg-gradient-to-r from-teal-300/40 to-transparent"></span></div>
+        <h3 class="mt-8 text-xl font-semibold tracking-tight">${s.name}</h3>
+        <p class="mt-3 text-sm leading-relaxed text-ivory/60">${s.body}</p>
+      </li>`).join('');
+
+    $('exp').innerHTML = EXPERIENCE.map((e) => `
+      <div data-reveal class="grid gap-3 py-8 md:grid-cols-[14rem_1fr_12rem] md:gap-8">
+        <div><div class="text-xl font-semibold">${e.company}</div><div class="mt-1 text-sm text-teal">${e.sector}</div></div>
+        <div><div class="font-semibold">${e.role}</div><p class="mt-2 leading-relaxed text-ink/65">${e.body}</p></div>
+        <div class="text-sm tabular-nums text-ink/50 md:text-right">${e.dates}</div>
+      </div>`).join('');
+    $('edu').innerHTML = EDUCATION.map((e) => `<div class="rounded-2xl border border-ink/10 bg-white p-6"><div class="text-xs font-bold uppercase tracking-[0.2em] text-ink/40">Education</div><div class="mt-3 text-lg font-semibold">${e.degree}</div><div class="text-ink/60">${e.school}</div></div>`).join('');
+
+    initFx();
+  </script>
+</body>
+</html>
